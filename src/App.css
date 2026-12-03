@@ -317,6 +317,41 @@ a { color: inherit; }
 .tour-registration-box:hover { border-color: var(--ink); background: #e7e8e2; }
 .tour-registration-box:focus-visible { outline: 2px solid var(--ember); outline-offset: 4px; }
 .tour-registration-box span:last-child { flex: 0 0 auto; color: var(--ember); }
+
+.getting-and-program-layout > div:first-child {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.getting-and-program-layout > div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.getting-and-program-layout .tour-registration-box {
+  max-width: 350px;
+  flex-shrink: 0;
+  width: auto;
+  background-color: #f5e6d3;
+  border: 2px solid #d85436;
+}
+
+.getting-and-program-layout .sold-out-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 12px 20px;
+  background: #e8dcc5;
+  border-radius: 2px;
+  flex-shrink: 0;
+  max-width: 300px;
+  width: auto;
+}
+
 .hero-tour-registration { width: 100%; min-height: 50px; padding: 10px 14px; background: var(--paper); font-size: 14px; }
 
 .getting-there {
@@ -382,17 +417,6 @@ a { color: inherit; }
 .aside-contact { padding-top: 20px; color: #686962; font-size: 14px; line-height: 1.8; }
 .aside-contact a { color: var(--ink); font-weight: 700; text-decoration-color: #d85436; text-underline-offset: 3px; }
 .aside-contact a span { color: #d85436; margin-left: 4px; }
-.sold-out-announcement {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 20px;
-  justify-content: flex-start;
-  padding: 32px clamp(24px, 8vw, 128px);
-  padding-left: 70px;
-  background: linear-gradient(135deg, #f8f8f5 0%, #f3f3f0 50%, #ebe9e2 100%);
-}
-
 .sold-out-box {
   display: flex;
   flex-direction: column;
@@ -421,15 +445,6 @@ a { color: inherit; }
   letter-spacing: 0.02em;
 }
 
-.sold-out-announcement .tour-registration-box {
-  max-width: 350px;
-  flex-shrink: 0;
-  width: auto;
-  background-color: #f5e6d3;
-  border: 2px solid #d85436;
-  border-color: #d85436;
-}
-
 .site-footer { min-height: 74px; display: flex; justify-content: space-between; align-items: center; gap: 18px; padding: 18px clamp(24px, 8vw, 128px); color: #d6d4ce; background: #10100f; font-size: 10px; }
 .site-footer span:last-child { color: #989992; }
 
@@ -451,11 +466,9 @@ a { color: inherit; }
 }
 @media (max-width: 900px) {
   .hero { min-height: 600px; height: 88svh; max-height: 720px; padding: 19px 21px 20px; }
-  .sold-out-announcement { flex-direction: column; gap: 12px; }
   .sold-out-box { padding: 10px 16px; }
   .sold-out-text { font-size: 14px; }
   .sold-out-subtext { font-size: 10px; }
-  .sold-out-announcement .tour-registration-box { width: 100%; max-width: none; border: 2px solid #d85436; }
   .site-header { align-items: flex-start; flex-wrap: wrap; gap: 10px; }
   .partner-logos { grid-template-columns: minmax(0, 1.5fr) minmax(0, .75fr) minmax(0, .75fr); gap: 10px; }
   .header-link { font-size: 10px; }

@@ -50,36 +50,37 @@ function App() {
         </div>
       </section>
 
-      <div className="sold-out-announcement">
-        <a className="tour-registration-box" href={tourRegistrationUrl} target="_blank" rel="noreferrer">
-          <span>Registration for THERIS lab tour</span>
-          <span aria-hidden="true">👆</span>
-        </a>
-        <div className="sold-out-box">
-          <span className="sold-out-text">SOLD OUT</span>
-          <span className="sold-out-subtext">see you in the next conference</span>
-        </div>
-      </div>
-
       <section className="getting-and-program-section" aria-label="Tour registration, getting there, and conference program">
         <div className="getting-and-program-layout">
-          <aside className="getting-there" aria-labelledby="getting-there-heading">
-            <p className="aside-label" id="getting-there-heading">Getting There:</p>
-            <p><strong>Train:</strong> Be'er Sheva North Train Station</p>
-            <p className="getting-there-subheading">Nearby parking lots:</p>
-            <ul>
-              <li>Sports Center parking lot</li>
-              <li>Ben-Gurion University external parking lot</li>
-              <li>University North Train Station parking lot</li>
-            </ul>
-            <p><a href="https://www.bgu.ac.il/general/maps" target="_blank" rel="noreferrer">View campus map <span aria-hidden="true">👆</span></a></p>
-          </aside>
-          <div className="conference-program-container">
-            <img
-              className="conference-program-image"
-              src={`${import.meta.env.BASE_URL}conference-program.png`}
-              alt="Conference program schedule, including the THERIS laboratories tour from 14:15 to 15:00"
-            />
+          <div>
+            <a className="tour-registration-box" href={tourRegistrationUrl} target="_blank" rel="noreferrer">
+              <span>Registration for THERIS lab tour</span>
+              <span aria-hidden="true">👆</span>
+            </a>
+            <aside className="getting-there" aria-labelledby="getting-there-heading">
+              <p className="aside-label" id="getting-there-heading">Getting There:</p>
+              <p><strong>Train:</strong> Be'er Sheva North Train Station</p>
+              <p className="getting-there-subheading">Nearby parking lots:</p>
+              <ul>
+                <li>Sports Center parking lot</li>
+                <li>Ben-Gurion University external parking lot</li>
+                <li>University North Train Station parking lot</li>
+              </ul>
+              <p><a href="https://www.bgu.ac.il/general/maps" target="_blank" rel="noreferrer">View campus map <span aria-hidden="true">👆</span></a></p>
+            </aside>
+          </div>
+          <div>
+            <div className="sold-out-box">
+              <span className="sold-out-text">SOLD OUT</span>
+              <span className="sold-out-subtext">see you in the next conference</span>
+            </div>
+            <div className="conference-program-container">
+              <img
+                className="conference-program-image"
+                src={`${import.meta.env.BASE_URL}conference-program.png`}
+                alt="Conference program schedule, including the THERIS laboratories tour from 14:15 to 15:00"
+              />
+            </div>
           </div>
         </div>
       </section>
