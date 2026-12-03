@@ -422,8 +422,8 @@ a { color: inherit; }
 }
 
 .sold-out-announcement .tour-registration-box {
-  flex: 1;
-  max-width: 600px;
+  max-width: 400px;
+  flex-shrink: 0;
   background-color: #f5e6d3;
   border-color: #d4c5b0;
 }
