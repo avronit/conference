@@ -426,6 +426,8 @@ a { color: inherit; }
   width: 100%;
   max-width: 400px;
   margin-top: 12px;
+  background-color: #f5e6d3;
+  border-color: #d4c5b0;
 }
 
 .site-footer { min-height: 74px; display: flex; justify-content: space-between; align-items: center; gap: 18px; padding: 18px clamp(24px, 8vw, 128px); color: #d6d4ce; background: #10100f; font-size: 10px; }
