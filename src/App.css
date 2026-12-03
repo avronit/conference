@@ -313,7 +313,7 @@ a { color: inherit; }
   max-width: 540px;
 }
 
-.tour-registration-box { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 16px; border: 1px solid #c9cac4; color: var(--ink); font-size: 16px; font-weight: 700; text-decoration: none; transition: background-color .18s ease, border-color .18s ease; }
+.tour-registration-box { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 12px 14px; border: 1px solid #c9cac4; color: var(--ink); font-size: 16px; font-weight: 700; text-decoration: none; transition: background-color .18s ease, border-color .18s ease; }
 .tour-registration-box:hover { border-color: var(--ink); background: #e7e8e2; }
 .tour-registration-box:focus-visible { outline: 2px solid var(--ember); outline-offset: 4px; }
 .tour-registration-box span:last-child { flex: 0 0 auto; color: var(--ember); }
@@ -386,7 +386,7 @@ a { color: inherit; }
   display: flex;
   flex-direction: row;
   align-items: center;
-  gap: 20px;
+  gap: 12px;
   justify-content: center;
   padding: 32px clamp(24px, 8vw, 128px);
   background: linear-gradient(135deg, #f8f8f5 0%, #f3f3f0 50%, #ebe9e2 100%);
@@ -422,7 +422,7 @@ a { color: inherit; }
 }
 
 .sold-out-announcement .tour-registration-box {
-  max-width: 400px;
+  max-width: 300px;
   flex-shrink: 0;
   background-color: #f5e6d3;
   border-color: #d4c5b0;
