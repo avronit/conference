@@ -51,14 +51,14 @@ function App() {
       </section>
 
       <div className="sold-out-announcement">
-        <div className="sold-out-box">
-          <span className="sold-out-text">SOLD OUT</span>
-          <span className="sold-out-subtext">see you in the next conference</span>
-        </div>
         <a className="tour-registration-box" href={tourRegistrationUrl} target="_blank" rel="noreferrer">
           <span>Registration for THERIS lab tour</span>
           <span aria-hidden="true">👆</span>
         </a>
+        <div className="sold-out-box">
+          <span className="sold-out-text">SOLD OUT</span>
+          <span className="sold-out-subtext">see you in the next conference</span>
+        </div>
       </div>
 
       <section className="getting-and-program-section" aria-label="Tour registration, getting there, and conference program">
