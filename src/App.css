@@ -455,7 +455,7 @@ a { color: inherit; }
   .sold-out-box { padding: 10px 16px; }
   .sold-out-text { font-size: 14px; }
   .sold-out-subtext { font-size: 10px; }
-  .sold-out-announcement .tour-registration-box { width: 100%; max-width: none; }
+  .sold-out-announcement .tour-registration-box { width: 100%; max-width: none; border: 2px solid #d85436; }
   .site-header { align-items: flex-start; flex-wrap: wrap; gap: 10px; }
   .partner-logos { grid-template-columns: minmax(0, 1.5fr) minmax(0, .75fr) minmax(0, .75fr); gap: 10px; }
   .header-link { font-size: 10px; }
