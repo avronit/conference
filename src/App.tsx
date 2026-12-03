@@ -44,7 +44,7 @@ function App() {
           </div>
           <div className="hero-cta-group">
             <a className="tour-registration-box hero-tour-registration" href={tourRegistrationUrl} target="_blank" rel="noreferrer">
-              <span>Registration for a tour of the THERIS laboratories</span>
+              <span>Registration for THERIS lab tour</span>
               <span aria-hidden="true">↗</span>
             </a>
             <a className="hero-theris-link button button-theris" href={therisUrl} target="_blank" rel="noreferrer">
