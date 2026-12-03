@@ -52,10 +52,6 @@ function App() {
             </a>
           </div>
         </div>
-        <div className="hero-footnote">
-          <span>Material characterization, Simulation, Material development and production</span>
-          <span>Abstract deadline <strong>22 November 2026</strong></span>
-        </div>
       </section>
 
       <div className="sold-out-announcement">
