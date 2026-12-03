@@ -44,7 +44,7 @@ function App() {
           </div>
           <div className="hero-cta-group">
             <a className="hero-theris-link button button-theris" href={therisUrl} target="_blank" rel="noreferrer">
-              Learn about THERIS <span aria-hidden="true">↗</span>
+              Learn about THERIS <span aria-hidden="true">👆</span>
             </a>
           </div>
         </div>
@@ -57,7 +57,7 @@ function App() {
         </div>
         <a className="tour-registration-box" href={tourRegistrationUrl} target="_blank" rel="noreferrer">
           <span>Registration for THERIS lab tour</span>
-          <span aria-hidden="true">↗</span>
+          <span aria-hidden="true">👆</span>
         </a>
       </div>
 
@@ -72,7 +72,7 @@ function App() {
               <li>Ben-Gurion University external parking lot</li>
               <li>University North Train Station parking lot</li>
             </ul>
-            <p><a href="https://www.bgu.ac.il/general/maps" target="_blank" rel="noreferrer">View campus map <span aria-hidden="true">↗</span></a></p>
+            <p><a href="https://www.bgu.ac.il/general/maps" target="_blank" rel="noreferrer">View campus map <span aria-hidden="true">👆</span></a></p>
           </aside>
           <div className="conference-program-container">
             <img
