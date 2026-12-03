@@ -384,7 +384,7 @@ a { color: inherit; }
 .aside-contact a span { color: #d85436; margin-left: 4px; }
 .sold-out-announcement {
   display: flex;
-  flex-direction: row;
+  flex-direction: column;
   align-items: flex-start;
   gap: 20px;
   justify-content: flex-start;
