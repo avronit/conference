@@ -409,7 +409,7 @@ a { color: inherit; }
 .sold-out-text {
   font-size: 48px;
   font-weight: 700;
-  color: #d85436;
+  color: #000;
   letter-spacing: 0.05em;
   text-transform: uppercase;
   font-family: var(--font-display);
