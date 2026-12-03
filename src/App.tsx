@@ -58,6 +58,13 @@ function App() {
         </div>
       </section>
 
+      <div className="sold-out-announcement">
+        <div className="sold-out-box">
+          <span className="sold-out-text">SOLD OUT</span>
+          <span className="sold-out-subtext">see you in the next conference</span>
+        </div>
+      </div>
+
       <section className="getting-and-program-section" aria-label="Tour registration, getting there, and conference program">
         <div className="getting-and-program-layout">
           <aside className="getting-there" aria-labelledby="getting-there-heading">
