@@ -384,9 +384,9 @@ a { color: inherit; }
 .aside-contact a span { color: #d85436; margin-left: 4px; }
 .sold-out-announcement {
   display: flex;
-  flex-direction: row;
-  align-items: center;
-  gap: 12px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
   justify-content: flex-start;
   padding: 32px clamp(24px, 8vw, 128px);
   background: linear-gradient(135deg, #f8f8f5 0%, #f3f3f0 50%, #ebe9e2 100%);
@@ -424,6 +424,7 @@ a { color: inherit; }
 .sold-out-announcement .tour-registration-box {
   max-width: 300px;
   flex-shrink: 0;
+  width: auto;
   background-color: #f5e6d3;
   border-color: #d4c5b0;
 }
