@@ -387,7 +387,7 @@ a { color: inherit; }
   flex-direction: row;
   align-items: center;
   gap: 12px;
-  justify-content: center;
+  justify-content: flex-start;
   padding: 32px clamp(24px, 8vw, 128px);
   background: linear-gradient(135deg, #f8f8f5 0%, #f3f3f0 50%, #ebe9e2 100%);
 }
