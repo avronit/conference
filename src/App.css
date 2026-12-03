@@ -384,8 +384,10 @@ a { color: inherit; }
 .aside-contact a span { color: #d85436; margin-left: 4px; }
 .sold-out-announcement {
   display: flex;
-  justify-content: center;
+  flex-direction: column;
   align-items: center;
+  gap: 20px;
+  justify-content: center;
   padding: 32px clamp(24px, 8vw, 128px);
   background: linear-gradient(135deg, #f8f8f5 0%, #f3f3f0 50%, #ebe9e2 100%);
 }
@@ -418,6 +420,12 @@ a { color: inherit; }
   color: #686962;
   font-weight: 500;
   letter-spacing: 0.02em;
+}
+
+.sold-out-announcement .tour-registration-box {
+  width: 100%;
+  max-width: 400px;
+  margin-top: 12px;
 }
 
 .site-footer { min-height: 74px; display: flex; justify-content: space-between; align-items: center; gap: 18px; padding: 18px clamp(24px, 8vw, 128px); color: #d6d4ce; background: #10100f; font-size: 10px; }

@@ -43,10 +43,6 @@ function App() {
             <h1 id="event-title">The 4<sup className="ordinal-suffix">th</sup> Conference on Materials and Technologies for Extreme Conditions</h1>
           </div>
           <div className="hero-cta-group">
-            <a className="tour-registration-box hero-tour-registration" href={tourRegistrationUrl} target="_blank" rel="noreferrer">
-              <span>Registration for THERIS lab tour</span>
-              <span aria-hidden="true">↗</span>
-            </a>
             <a className="hero-theris-link button button-theris" href={therisUrl} target="_blank" rel="noreferrer">
               Learn about THERIS <span aria-hidden="true">↗</span>
             </a>
@@ -59,6 +55,10 @@ function App() {
           <span className="sold-out-text">SOLD OUT</span>
           <span className="sold-out-subtext">see you in the next conference</span>
         </div>
+        <a className="tour-registration-box" href={tourRegistrationUrl} target="_blank" rel="noreferrer">
+          <span>Registration for THERIS lab tour</span>
+          <span aria-hidden="true">↗</span>
+        </a>
       </div>
 
       <section className="getting-and-program-section" aria-label="Tour registration, getting there, and conference program">
