@@ -384,7 +384,7 @@ a { color: inherit; }
 .aside-contact a span { color: #d85436; margin-left: 4px; }
 .sold-out-announcement {
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
   align-items: center;
   gap: 20px;
   justify-content: center;
@@ -397,17 +397,16 @@ a { color: inherit; }
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 12px;
-  padding: 36px 48px;
+  gap: 6px;
+  padding: 12px 20px;
   border: 2px solid #d85436;
   background: #e8dcc5;
   border-radius: 2px;
-  max-width: 400px;
-  width: 100%;
+  flex-shrink: 0;
 }
 
 .sold-out-text {
-  font-size: 48px;
+  font-size: 18px;
   font-weight: 700;
   color: #000;
   letter-spacing: 0.05em;
@@ -416,16 +415,15 @@ a { color: inherit; }
 }
 
 .sold-out-subtext {
-  font-size: 16px;
+  font-size: 11px;
   color: #686962;
   font-weight: 500;
   letter-spacing: 0.02em;
 }
 
 .sold-out-announcement .tour-registration-box {
-  width: 100%;
+  flex: 1;
   max-width: 500px;
-  margin-top: 12px;
   background-color: #f5e6d3;
   border-color: #d4c5b0;
 }
@@ -451,9 +449,11 @@ a { color: inherit; }
 }
 @media (max-width: 620px) {
   .hero { min-height: 600px; height: 88svh; max-height: 720px; padding: 19px 21px 20px; }
-  .sold-out-box { padding: 24px 28px; }
-  .sold-out-text { font-size: 32px; }
-  .sold-out-subtext { font-size: 14px; }
+  .sold-out-announcement { flex-direction: column; gap: 12px; }
+  .sold-out-box { padding: 10px 16px; }
+  .sold-out-text { font-size: 14px; }
+  .sold-out-subtext { font-size: 10px; }
+  .sold-out-announcement .tour-registration-box { width: 100%; }
   .site-header { align-items: flex-start; flex-wrap: wrap; gap: 10px; }
   .partner-logos { grid-template-columns: minmax(0, 1.5fr) minmax(0, .75fr) minmax(0, .75fr); gap: 10px; }
   .header-link { font-size: 10px; }
